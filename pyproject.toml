@@ -1,0 +1,14 @@
+[project]
+name = "competitor-analysis"
+version = "0.1.0"
+description = "CLI tool to find competitor product URLs from a Home Depot SKU and generate reports."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+competitor-analysis = "competitor_analysis.cli:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
